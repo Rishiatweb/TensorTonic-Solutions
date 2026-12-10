@@ -4,8 +4,8 @@ def gradient_descent_quadratic(a: float, b: float, c: float, x0: float, lr: floa
     """
     # Write code here
     x = x0
-    for i in range(steps):
+    for _ in range(steps):
         gradient = 2*a*x + b
-        x = x-lr*gradient
-    return x
+        x -= lr*gradient
+    return float(x)
     pass
